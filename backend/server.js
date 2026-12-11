@@ -20,7 +20,7 @@ app.get("/", (req, res) => {
 
 // MongoDB connection
 mongoose
-  .connect("mongodb+srv://Madhumita:Madhumita@cluster0.lcjqtr2.mongodb.net/todoDB")
+  .connect(process.env.MONGODB_URI)
   .then(() => console.log("MongoDB connected"))
   .catch((err) => console.log("MongoDB connection error:", err));
 
